@@ -1,0 +1,13 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Author>miaw0110</Author>
+    <Name>MacroPin Note</Name>
+    <Punchline>Pin spread macros and map flags from chat into a small note window.</Punchline>
+    <Description>Pins multi-line chat macros (party/alliance) into tabs in a small always-on-top note, highlights your assigned position and keeps map flags for one-click map display. チャットの散開マクロをタブ付き小窓に固定表示し、担当ポジションの強調と地図フラグの保持ができます。</Description>
+    <Tags>party;chat;macro;map</Tags>
+    <RepoUrl>https://github.com/miaw0110/MacroPinNote</RepoUrl>
+    <IconUrl>https://raw.githubusercontent.com/miaw0110/MacroPinNote/main/images/icon.png</IconUrl>
+  </PropertyGroup>
+</Project>
