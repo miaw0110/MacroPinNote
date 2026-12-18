@@ -1,0 +1,27 @@
+[
+  {
+    "ApplicableVersion": "any",
+    "AssemblyVersion": "1.0.0.0",
+    "Author": "miaw0110",
+    "Changelog": "Initial release.",
+    "DalamudApiLevel": 15,
+    "Description": "Pins multi-line chat macros (party/alliance) into tabs in a small always-on-top note, highlights your assigned position and keeps map flags for one-click map display. Open with /mpn. チャットの散開マクロをタブ付き小窓に固定表示し、担当ポジションの強調と地図フラグの保持ができます。",
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/miaw0110/MacroPinNote/releases/download/v1.0.0/MacroPinNote.zip",
+    "DownloadLinkUpdate": "https://github.com/miaw0110/MacroPinNote/releases/download/v1.0.0/MacroPinNote.zip",
+    "IconUrl": "https://raw.githubusercontent.com/miaw0110/MacroPinNote/main/images/icon.png",
+    "InternalName": "MacroPinNote",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797611801,
+    "Name": "MacroPin Note",
+    "Punchline": "Pin spread macros and map flags from chat into a small note window.",
+    "RepoUrl": "https://github.com/miaw0110/MacroPinNote",
+    "Tags": [
+      "party",
+      "chat",
+      "macro",
+      "map"
+    ]
+  }
+]
